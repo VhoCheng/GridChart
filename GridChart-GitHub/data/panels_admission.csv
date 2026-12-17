@@ -1,0 +1,15 @@
+selector,source,n,entered,exact,inexact,abstain,single_exact,multi_exact
+aligned_stable,ISO1,31,9,9,0,22,1,8
+aligned_stable,ISO2,103,32,32,0,71,2,30
+aligned_stable,ISO3,34,0,0,0,34,0,0
+aligned_stable,ISO4,102,59,59,0,43,5,54
+aligned_stable,ISO5,65,44,44,0,21,2,42
+aligned_stable,ISO6,28,0,0,0,28,0,0
+aligned_stable,all,363,144,144,0,219,10,134
+nearby,ISO1,31,2,2,0,29,0,2
+nearby,ISO2,103,18,18,0,85,3,15
+nearby,ISO3,34,0,0,0,34,0,0
+nearby,ISO4,102,3,3,0,99,0,3
+nearby,ISO5,65,0,0,0,65,0,0
+nearby,ISO6,28,0,0,0,28,0,0
+nearby,all,363,23,23,0,340,3,20

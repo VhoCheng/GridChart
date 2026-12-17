@@ -1,0 +1,7 @@
+selector,subset,events,windows,pairs,triples,quads,G,N,maximum_fraction,swaps
+nearby,complete,3,5,4,4,0,8,20,0.4,32
+nearby,shared_complete,3,4,3,3,0,6,15,0.4,24
+nearby,selector_only,1,1,1,1,0,2,5,0.4,8
+aligned_stable,complete,4,8,13,24,9,46,134,0.34328358208955223,278
+aligned_stable,shared_complete,3,4,3,3,0,6,15,0.4,24
+aligned_stable,selector_only,4,8,10,21,9,40,119,0.33613445378151263,254

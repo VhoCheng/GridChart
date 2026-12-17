@@ -1,0 +1,1135 @@
+group,scenario,condition,method,n,called,correct,wrong,abstain,trusted_prefix
+June London,nominal,present,split,24,22,22,0,2,24
+2023,nominal,present,split,60,41,41,0,19,41
+Primary pooled,nominal,present,split,172,77,71,6,95,153
+June London,nominal,present,split_legacy,24,22,22,0,2,24
+2023,nominal,present,split_legacy,60,41,41,0,19,41
+Primary pooled,nominal,present,split_legacy,172,77,77,0,95,153
+June London,nominal,present,suffix_raw,24,23,23,0,1,24
+2023,nominal,present,suffix_raw,60,41,41,0,19,41
+Primary pooled,nominal,present,suffix_raw,172,115,99,16,57,153
+June London,nominal,present,fallback,24,23,23,0,1,24
+2023,nominal,present,fallback,60,41,41,0,19,41
+Primary pooled,nominal,present,fallback,172,115,115,0,57,153
+June London,nominal,present,same_calls_raw,24,23,23,0,1,24
+2023,nominal,present,same_calls_raw,60,40,40,0,20,41
+Primary pooled,nominal,present,same_calls_raw,172,114,98,16,58,153
+June London,nominal,present,trusted,24,23,23,0,1,24
+2023,nominal,present,trusted,60,40,40,0,20,41
+Primary pooled,nominal,present,trusted,172,114,114,0,58,153
+June London,nominal,present,prefix_only,24,24,24,0,0,24
+2023,nominal,present,prefix_only,60,41,41,0,19,41
+Primary pooled,nominal,present,prefix_only,172,153,153,0,19,153
+June London,common_minus10,present,split,24,22,0,22,2,24
+2023,common_minus10,present,split,60,41,0,41,19,41
+Primary pooled,common_minus10,present,split,172,77,10,67,95,153
+June London,common_minus10,present,split_legacy,24,22,22,0,2,24
+2023,common_minus10,present,split_legacy,60,41,39,2,19,41
+Primary pooled,common_minus10,present,split_legacy,172,77,70,7,95,153
+June London,common_minus10,present,suffix_raw,24,23,0,23,1,24
+2023,common_minus10,present,suffix_raw,60,41,0,41,19,41
+Primary pooled,common_minus10,present,suffix_raw,172,115,30,85,57,153
+June London,common_minus10,present,fallback,24,23,23,0,1,24
+2023,common_minus10,present,fallback,60,41,40,1,19,41
+Primary pooled,common_minus10,present,fallback,172,115,114,1,57,153
+June London,common_minus10,present,same_calls_raw,24,23,0,23,1,24
+2023,common_minus10,present,same_calls_raw,60,40,0,40,20,41
+Primary pooled,common_minus10,present,same_calls_raw,172,114,30,84,58,153
+June London,common_minus10,present,trusted,24,23,23,0,1,24
+2023,common_minus10,present,trusted,60,40,40,0,20,41
+Primary pooled,common_minus10,present,trusted,172,114,114,0,58,153
+June London,common_minus10,present,prefix_only,24,24,24,0,0,24
+2023,common_minus10,present,prefix_only,60,41,41,0,19,41
+Primary pooled,common_minus10,present,prefix_only,172,153,153,0,19,153
+June London,common_plus10,present,split,24,22,0,22,2,24
+2023,common_plus10,present,split,60,41,0,41,19,41
+Primary pooled,common_plus10,present,split,172,77,0,77,95,113
+June London,common_plus10,present,split_legacy,24,22,22,0,2,24
+2023,common_plus10,present,split_legacy,60,41,39,2,19,41
+Primary pooled,common_plus10,present,split_legacy,172,77,63,14,95,113
+June London,common_plus10,present,suffix_raw,24,23,0,23,1,24
+2023,common_plus10,present,suffix_raw,60,41,0,41,19,41
+Primary pooled,common_plus10,present,suffix_raw,172,115,0,115,57,113
+June London,common_plus10,present,fallback,24,23,23,0,1,24
+2023,common_plus10,present,fallback,60,41,40,1,19,41
+Primary pooled,common_plus10,present,fallback,172,115,86,29,57,113
+June London,common_plus10,present,same_calls_raw,24,23,0,23,1,24
+2023,common_plus10,present,same_calls_raw,60,40,0,40,20,41
+Primary pooled,common_plus10,present,same_calls_raw,172,86,0,86,86,113
+June London,common_plus10,present,trusted,24,23,23,0,1,24
+2023,common_plus10,present,trusted,60,40,40,0,20,41
+Primary pooled,common_plus10,present,trusted,172,86,86,0,86,113
+June London,common_plus10,present,prefix_only,24,24,24,0,0,24
+2023,common_plus10,present,prefix_only,60,41,41,0,19,41
+Primary pooled,common_plus10,present,prefix_only,172,113,113,0,59,113
+June London,jump_minus10,present,split,24,22,0,22,2,24
+2023,jump_minus10,present,split,60,41,0,41,19,41
+Primary pooled,jump_minus10,present,split,172,77,10,67,95,153
+June London,jump_minus10,present,split_legacy,24,22,0,22,2,24
+2023,jump_minus10,present,split_legacy,60,41,0,41,19,41
+Primary pooled,jump_minus10,present,split_legacy,172,77,1,76,95,153
+June London,jump_minus10,present,suffix_raw,24,23,0,23,1,24
+2023,jump_minus10,present,suffix_raw,60,41,0,41,19,41
+Primary pooled,jump_minus10,present,suffix_raw,172,115,30,85,57,153
+June London,jump_minus10,present,fallback,24,23,0,23,1,24
+2023,jump_minus10,present,fallback,60,41,0,41,19,41
+Primary pooled,jump_minus10,present,fallback,172,115,0,115,57,153
+June London,jump_minus10,present,same_calls_raw,24,23,0,23,1,24
+2023,jump_minus10,present,same_calls_raw,60,40,0,40,20,41
+Primary pooled,jump_minus10,present,same_calls_raw,172,114,30,84,58,153
+June London,jump_minus10,present,trusted,24,23,0,23,1,24
+2023,jump_minus10,present,trusted,60,40,0,40,20,41
+Primary pooled,jump_minus10,present,trusted,172,114,0,114,58,153
+June London,jump_minus10,present,prefix_only,24,24,24,0,0,24
+2023,jump_minus10,present,prefix_only,60,41,41,0,19,41
+Primary pooled,jump_minus10,present,prefix_only,172,153,153,0,19,153
+June London,jump_plus10,present,split,24,22,0,22,2,24
+2023,jump_plus10,present,split,60,41,0,41,19,41
+Primary pooled,jump_plus10,present,split,172,77,0,77,95,153
+June London,jump_plus10,present,split_legacy,24,22,0,22,2,24
+2023,jump_plus10,present,split_legacy,60,41,0,41,19,41
+Primary pooled,jump_plus10,present,split_legacy,172,77,0,77,95,153
+June London,jump_plus10,present,suffix_raw,24,23,0,23,1,24
+2023,jump_plus10,present,suffix_raw,60,41,0,41,19,41
+Primary pooled,jump_plus10,present,suffix_raw,172,115,0,115,57,153
+June London,jump_plus10,present,fallback,24,23,0,23,1,24
+2023,jump_plus10,present,fallback,60,41,0,41,19,41
+Primary pooled,jump_plus10,present,fallback,172,115,0,115,57,153
+June London,jump_plus10,present,same_calls_raw,24,23,0,23,1,24
+2023,jump_plus10,present,same_calls_raw,60,40,0,40,20,41
+Primary pooled,jump_plus10,present,same_calls_raw,172,114,0,114,58,153
+June London,jump_plus10,present,trusted,24,23,0,23,1,24
+2023,jump_plus10,present,trusted,60,40,0,40,20,41
+Primary pooled,jump_plus10,present,trusted,172,114,0,114,58,153
+June London,jump_plus10,present,prefix_only,24,24,24,0,0,24
+2023,jump_plus10,present,prefix_only,60,41,41,0,19,41
+Primary pooled,jump_plus10,present,prefix_only,172,153,153,0,19,153
+June London,nominal,drop_minute,split,24,0,0,0,24,24
+2023,nominal,drop_minute,split,60,0,0,0,60,41
+Primary pooled,nominal,drop_minute,split,172,0,0,0,172,153
+June London,nominal,drop_minute,split_legacy,24,0,0,0,24,24
+2023,nominal,drop_minute,split_legacy,60,0,0,0,60,41
+Primary pooled,nominal,drop_minute,split_legacy,172,0,0,0,172,153
+June London,nominal,drop_minute,suffix_raw,24,0,0,0,24,24
+2023,nominal,drop_minute,suffix_raw,60,0,0,0,60,41
+Primary pooled,nominal,drop_minute,suffix_raw,172,0,0,0,172,153
+June London,nominal,drop_minute,fallback,24,0,0,0,24,24
+2023,nominal,drop_minute,fallback,60,0,0,0,60,41
+Primary pooled,nominal,drop_minute,fallback,172,0,0,0,172,153
+June London,nominal,drop_minute,same_calls_raw,24,0,0,0,24,24
+2023,nominal,drop_minute,same_calls_raw,60,0,0,0,60,41
+Primary pooled,nominal,drop_minute,same_calls_raw,172,0,0,0,172,153
+June London,nominal,drop_minute,trusted,24,0,0,0,24,24
+2023,nominal,drop_minute,trusted,60,0,0,0,60,41
+Primary pooled,nominal,drop_minute,trusted,172,0,0,0,172,153
+June London,nominal,drop_minute,prefix_only,24,24,0,24,0,24
+2023,nominal,drop_minute,prefix_only,60,41,0,41,19,41
+Primary pooled,nominal,drop_minute,prefix_only,172,153,0,153,19,153
+June London,nominal,drop_day,split,24,0,0,0,24,0
+2023,nominal,drop_day,split,60,0,0,0,60,0
+Primary pooled,nominal,drop_day,split,172,0,0,0,172,0
+June London,nominal,drop_day,split_legacy,24,0,0,0,24,0
+2023,nominal,drop_day,split_legacy,60,0,0,0,60,0
+Primary pooled,nominal,drop_day,split_legacy,172,0,0,0,172,0
+June London,nominal,drop_day,suffix_raw,24,0,0,0,24,0
+2023,nominal,drop_day,suffix_raw,60,0,0,0,60,0
+Primary pooled,nominal,drop_day,suffix_raw,172,0,0,0,172,0
+June London,nominal,drop_day,fallback,24,0,0,0,24,0
+2023,nominal,drop_day,fallback,60,0,0,0,60,0
+Primary pooled,nominal,drop_day,fallback,172,0,0,0,172,0
+June London,nominal,drop_day,same_calls_raw,24,0,0,0,24,0
+2023,nominal,drop_day,same_calls_raw,60,0,0,0,60,0
+Primary pooled,nominal,drop_day,same_calls_raw,172,0,0,0,172,0
+June London,nominal,drop_day,trusted,24,0,0,0,24,0
+2023,nominal,drop_day,trusted,60,0,0,0,60,0
+Primary pooled,nominal,drop_day,trusted,172,0,0,0,172,0
+June London,nominal,drop_day,prefix_only,24,0,0,0,24,0
+2023,nominal,drop_day,prefix_only,60,0,0,0,60,0
+Primary pooled,nominal,drop_day,prefix_only,172,0,0,0,172,0
+June London,nominal,wrong_slot,split,24,22,0,22,2,24
+2023,nominal,wrong_slot,split,60,41,0,41,19,41
+Primary pooled,nominal,wrong_slot,split,172,77,0,77,95,153
+June London,nominal,wrong_slot,split_legacy,24,22,0,22,2,24
+2023,nominal,wrong_slot,split_legacy,60,41,0,41,19,41
+Primary pooled,nominal,wrong_slot,split_legacy,172,77,0,77,95,153
+June London,nominal,wrong_slot,suffix_raw,24,0,0,0,24,24
+2023,nominal,wrong_slot,suffix_raw,60,0,0,0,60,41
+Primary pooled,nominal,wrong_slot,suffix_raw,172,3,0,3,169,153
+June London,nominal,wrong_slot,fallback,24,0,0,0,24,24
+2023,nominal,wrong_slot,fallback,60,0,0,0,60,41
+Primary pooled,nominal,wrong_slot,fallback,172,3,0,3,169,153
+June London,nominal,wrong_slot,same_calls_raw,24,0,0,0,24,24
+2023,nominal,wrong_slot,same_calls_raw,60,0,0,0,60,41
+Primary pooled,nominal,wrong_slot,same_calls_raw,172,3,0,3,169,153
+June London,nominal,wrong_slot,trusted,24,0,0,0,24,24
+2023,nominal,wrong_slot,trusted,60,0,0,0,60,41
+Primary pooled,nominal,wrong_slot,trusted,172,3,0,3,169,153
+June London,nominal,wrong_slot,prefix_only,24,24,0,24,0,24
+2023,nominal,wrong_slot,prefix_only,60,41,0,41,19,41
+Primary pooled,nominal,wrong_slot,prefix_only,172,153,0,153,19,153
+June London,nominal,reverse,split,24,1,0,1,23,24
+2023,nominal,reverse,split,60,1,0,1,59,41
+Primary pooled,nominal,reverse,split,172,1,0,1,171,153
+June London,nominal,reverse,split_legacy,24,1,0,1,23,24
+2023,nominal,reverse,split_legacy,60,1,0,1,59,41
+Primary pooled,nominal,reverse,split_legacy,172,1,0,1,171,153
+June London,nominal,reverse,suffix_raw,24,0,0,0,24,24
+2023,nominal,reverse,suffix_raw,60,0,0,0,60,41
+Primary pooled,nominal,reverse,suffix_raw,172,1,0,1,171,153
+June London,nominal,reverse,fallback,24,0,0,0,24,24
+2023,nominal,reverse,fallback,60,0,0,0,60,41
+Primary pooled,nominal,reverse,fallback,172,1,0,1,171,153
+June London,nominal,reverse,same_calls_raw,24,0,0,0,24,24
+2023,nominal,reverse,same_calls_raw,60,0,0,0,60,41
+Primary pooled,nominal,reverse,same_calls_raw,172,1,0,1,171,153
+June London,nominal,reverse,trusted,24,0,0,0,24,24
+2023,nominal,reverse,trusted,60,0,0,0,60,41
+Primary pooled,nominal,reverse,trusted,172,1,0,1,171,153
+June London,nominal,reverse,prefix_only,24,24,0,24,0,24
+2023,nominal,reverse,prefix_only,60,41,0,41,19,41
+Primary pooled,nominal,reverse,prefix_only,172,153,0,153,19,153
+June Stockholm,nominal,present,split,24,0,0,0,24,0
+Foreign,nominal,present,split,41,0,0,0,41,0
+June Stockholm,nominal,present,split_legacy,24,0,0,0,24,0
+Foreign,nominal,present,split_legacy,41,0,0,0,41,0
+June Stockholm,nominal,present,suffix_raw,24,0,0,0,24,0
+Foreign,nominal,present,suffix_raw,41,0,0,0,41,0
+June Stockholm,nominal,present,fallback,24,0,0,0,24,0
+Foreign,nominal,present,fallback,41,0,0,0,41,0
+June Stockholm,nominal,present,same_calls_raw,24,0,0,0,24,0
+Foreign,nominal,present,same_calls_raw,41,0,0,0,41,0
+June Stockholm,nominal,present,trusted,24,0,0,0,24,0
+Foreign,nominal,present,trusted,41,0,0,0,41,0
+June Stockholm,nominal,present,prefix_only,24,0,0,0,24,0
+Foreign,nominal,present,prefix_only,41,0,0,0,41,0
+June Stockholm,common_minus10,present,split,24,0,0,0,24,0
+Foreign,common_minus10,present,split,41,0,0,0,41,0
+June Stockholm,common_minus10,present,split_legacy,24,0,0,0,24,0
+Foreign,common_minus10,present,split_legacy,41,0,0,0,41,0
+June Stockholm,common_minus10,present,suffix_raw,24,0,0,0,24,0
+Foreign,common_minus10,present,suffix_raw,41,0,0,0,41,0
+June Stockholm,common_minus10,present,fallback,24,0,0,0,24,0
+Foreign,common_minus10,present,fallback,41,0,0,0,41,0
+June Stockholm,common_minus10,present,same_calls_raw,24,0,0,0,24,0
+Foreign,common_minus10,present,same_calls_raw,41,0,0,0,41,0
+June Stockholm,common_minus10,present,trusted,24,0,0,0,24,0
+Foreign,common_minus10,present,trusted,41,0,0,0,41,0
+June Stockholm,common_minus10,present,prefix_only,24,0,0,0,24,0
+Foreign,common_minus10,present,prefix_only,41,0,0,0,41,0
+June Stockholm,common_plus10,present,split,24,0,0,0,24,0
+Foreign,common_plus10,present,split,41,0,0,0,41,0
+June Stockholm,common_plus10,present,split_legacy,24,0,0,0,24,0
+Foreign,common_plus10,present,split_legacy,41,0,0,0,41,0
+June Stockholm,common_plus10,present,suffix_raw,24,0,0,0,24,0
+Foreign,common_plus10,present,suffix_raw,41,0,0,0,41,0
+June Stockholm,common_plus10,present,fallback,24,0,0,0,24,0
+Foreign,common_plus10,present,fallback,41,0,0,0,41,0
+June Stockholm,common_plus10,present,same_calls_raw,24,0,0,0,24,0
+Foreign,common_plus10,present,same_calls_raw,41,0,0,0,41,0
+June Stockholm,common_plus10,present,trusted,24,0,0,0,24,0
+Foreign,common_plus10,present,trusted,41,0,0,0,41,0
+June Stockholm,common_plus10,present,prefix_only,24,0,0,0,24,0
+Foreign,common_plus10,present,prefix_only,41,0,0,0,41,0
+June Stockholm,jump_minus10,present,split,24,0,0,0,24,0
+Foreign,jump_minus10,present,split,41,0,0,0,41,0
+June Stockholm,jump_minus10,present,split_legacy,24,0,0,0,24,0
+Foreign,jump_minus10,present,split_legacy,41,0,0,0,41,0
+June Stockholm,jump_minus10,present,suffix_raw,24,0,0,0,24,0
+Foreign,jump_minus10,present,suffix_raw,41,0,0,0,41,0
+June Stockholm,jump_minus10,present,fallback,24,0,0,0,24,0
+Foreign,jump_minus10,present,fallback,41,0,0,0,41,0
+June Stockholm,jump_minus10,present,same_calls_raw,24,0,0,0,24,0
+Foreign,jump_minus10,present,same_calls_raw,41,0,0,0,41,0
+June Stockholm,jump_minus10,present,trusted,24,0,0,0,24,0
+Foreign,jump_minus10,present,trusted,41,0,0,0,41,0
+June Stockholm,jump_minus10,present,prefix_only,24,0,0,0,24,0
+Foreign,jump_minus10,present,prefix_only,41,0,0,0,41,0
+June Stockholm,jump_plus10,present,split,24,0,0,0,24,0
+Foreign,jump_plus10,present,split,41,0,0,0,41,0
+June Stockholm,jump_plus10,present,split_legacy,24,0,0,0,24,0
+Foreign,jump_plus10,present,split_legacy,41,0,0,0,41,0
+June Stockholm,jump_plus10,present,suffix_raw,24,0,0,0,24,0
+Foreign,jump_plus10,present,suffix_raw,41,0,0,0,41,0
+June Stockholm,jump_plus10,present,fallback,24,0,0,0,24,0
+Foreign,jump_plus10,present,fallback,41,0,0,0,41,0
+June Stockholm,jump_plus10,present,same_calls_raw,24,0,0,0,24,0
+Foreign,jump_plus10,present,same_calls_raw,41,0,0,0,41,0
+June Stockholm,jump_plus10,present,trusted,24,0,0,0,24,0
+Foreign,jump_plus10,present,trusted,41,0,0,0,41,0
+June Stockholm,jump_plus10,present,prefix_only,24,0,0,0,24,0
+Foreign,jump_plus10,present,prefix_only,41,0,0,0,41,0
+June Stockholm,nominal,drop_minute,split,24,0,0,0,24,0
+Foreign,nominal,drop_minute,split,41,0,0,0,41,0
+June Stockholm,nominal,drop_minute,split_legacy,24,0,0,0,24,0
+Foreign,nominal,drop_minute,split_legacy,41,0,0,0,41,0
+June Stockholm,nominal,drop_minute,suffix_raw,24,0,0,0,24,0
+Foreign,nominal,drop_minute,suffix_raw,41,0,0,0,41,0
+June Stockholm,nominal,drop_minute,fallback,24,0,0,0,24,0
+Foreign,nominal,drop_minute,fallback,41,0,0,0,41,0
+June Stockholm,nominal,drop_minute,same_calls_raw,24,0,0,0,24,0
+Foreign,nominal,drop_minute,same_calls_raw,41,0,0,0,41,0
+June Stockholm,nominal,drop_minute,trusted,24,0,0,0,24,0
+Foreign,nominal,drop_minute,trusted,41,0,0,0,41,0
+June Stockholm,nominal,drop_minute,prefix_only,24,0,0,0,24,0
+Foreign,nominal,drop_minute,prefix_only,41,0,0,0,41,0
+June Stockholm,nominal,drop_day,split,24,0,0,0,24,0
+Foreign,nominal,drop_day,split,41,0,0,0,41,0
+June Stockholm,nominal,drop_day,split_legacy,24,0,0,0,24,0
+Foreign,nominal,drop_day,split_legacy,41,0,0,0,41,0
+June Stockholm,nominal,drop_day,suffix_raw,24,0,0,0,24,0
+Foreign,nominal,drop_day,suffix_raw,41,0,0,0,41,0
+June Stockholm,nominal,drop_day,fallback,24,0,0,0,24,0
+Foreign,nominal,drop_day,fallback,41,0,0,0,41,0
+June Stockholm,nominal,drop_day,same_calls_raw,24,0,0,0,24,0
+Foreign,nominal,drop_day,same_calls_raw,41,0,0,0,41,0
+June Stockholm,nominal,drop_day,trusted,24,0,0,0,24,0
+Foreign,nominal,drop_day,trusted,41,0,0,0,41,0
+June Stockholm,nominal,drop_day,prefix_only,24,0,0,0,24,0
+Foreign,nominal,drop_day,prefix_only,41,0,0,0,41,0
+June Stockholm,nominal,wrong_slot,split,24,0,0,0,24,0
+Foreign,nominal,wrong_slot,split,41,0,0,0,41,0
+June Stockholm,nominal,wrong_slot,split_legacy,24,0,0,0,24,0
+Foreign,nominal,wrong_slot,split_legacy,41,0,0,0,41,0
+June Stockholm,nominal,wrong_slot,suffix_raw,24,0,0,0,24,0
+Foreign,nominal,wrong_slot,suffix_raw,41,0,0,0,41,0
+June Stockholm,nominal,wrong_slot,fallback,24,0,0,0,24,0
+Foreign,nominal,wrong_slot,fallback,41,0,0,0,41,0
+June Stockholm,nominal,wrong_slot,same_calls_raw,24,0,0,0,24,0
+Foreign,nominal,wrong_slot,same_calls_raw,41,0,0,0,41,0
+June Stockholm,nominal,wrong_slot,trusted,24,0,0,0,24,0
+Foreign,nominal,wrong_slot,trusted,41,0,0,0,41,0
+June Stockholm,nominal,wrong_slot,prefix_only,24,0,0,0,24,0
+Foreign,nominal,wrong_slot,prefix_only,41,0,0,0,41,0
+June Stockholm,nominal,reverse,split,24,0,0,0,24,0
+Foreign,nominal,reverse,split,41,0,0,0,41,0
+June Stockholm,nominal,reverse,split_legacy,24,0,0,0,24,0
+Foreign,nominal,reverse,split_legacy,41,0,0,0,41,0
+June Stockholm,nominal,reverse,suffix_raw,24,0,0,0,24,0
+Foreign,nominal,reverse,suffix_raw,41,0,0,0,41,0
+June Stockholm,nominal,reverse,fallback,24,0,0,0,24,0
+Foreign,nominal,reverse,fallback,41,0,0,0,41,0
+June Stockholm,nominal,reverse,same_calls_raw,24,0,0,0,24,0
+Foreign,nominal,reverse,same_calls_raw,41,0,0,0,41,0
+June Stockholm,nominal,reverse,trusted,24,0,0,0,24,0
+Foreign,nominal,reverse,trusted,41,0,0,0,41,0
+June Stockholm,nominal,reverse,prefix_only,24,0,0,0,24,0
+Foreign,nominal,reverse,prefix_only,41,0,0,0,41,0
+September Belfort,nominal,present,split,17,0,0,0,17,0
+September Belfort,nominal,present,split_legacy,17,0,0,0,17,0
+September Belfort,nominal,present,suffix_raw,17,0,0,0,17,0
+September Belfort,nominal,present,fallback,17,0,0,0,17,0
+September Belfort,nominal,present,same_calls_raw,17,0,0,0,17,0
+September Belfort,nominal,present,trusted,17,0,0,0,17,0
+September Belfort,nominal,present,prefix_only,17,0,0,0,17,0
+September Belfort,common_minus10,present,split,17,0,0,0,17,0
+September Belfort,common_minus10,present,split_legacy,17,0,0,0,17,0
+September Belfort,common_minus10,present,suffix_raw,17,0,0,0,17,0
+September Belfort,common_minus10,present,fallback,17,0,0,0,17,0
+September Belfort,common_minus10,present,same_calls_raw,17,0,0,0,17,0
+September Belfort,common_minus10,present,trusted,17,0,0,0,17,0
+September Belfort,common_minus10,present,prefix_only,17,0,0,0,17,0
+September Belfort,common_plus10,present,split,17,0,0,0,17,0
+September Belfort,common_plus10,present,split_legacy,17,0,0,0,17,0
+September Belfort,common_plus10,present,suffix_raw,17,0,0,0,17,0
+September Belfort,common_plus10,present,fallback,17,0,0,0,17,0
+September Belfort,common_plus10,present,same_calls_raw,17,0,0,0,17,0
+September Belfort,common_plus10,present,trusted,17,0,0,0,17,0
+September Belfort,common_plus10,present,prefix_only,17,0,0,0,17,0
+September Belfort,jump_minus10,present,split,17,0,0,0,17,0
+September Belfort,jump_minus10,present,split_legacy,17,0,0,0,17,0
+September Belfort,jump_minus10,present,suffix_raw,17,0,0,0,17,0
+September Belfort,jump_minus10,present,fallback,17,0,0,0,17,0
+September Belfort,jump_minus10,present,same_calls_raw,17,0,0,0,17,0
+September Belfort,jump_minus10,present,trusted,17,0,0,0,17,0
+September Belfort,jump_minus10,present,prefix_only,17,0,0,0,17,0
+September Belfort,jump_plus10,present,split,17,0,0,0,17,0
+September Belfort,jump_plus10,present,split_legacy,17,0,0,0,17,0
+September Belfort,jump_plus10,present,suffix_raw,17,0,0,0,17,0
+September Belfort,jump_plus10,present,fallback,17,0,0,0,17,0
+September Belfort,jump_plus10,present,same_calls_raw,17,0,0,0,17,0
+September Belfort,jump_plus10,present,trusted,17,0,0,0,17,0
+September Belfort,jump_plus10,present,prefix_only,17,0,0,0,17,0
+September Belfort,nominal,drop_minute,split,17,0,0,0,17,0
+September Belfort,nominal,drop_minute,split_legacy,17,0,0,0,17,0
+September Belfort,nominal,drop_minute,suffix_raw,17,0,0,0,17,0
+September Belfort,nominal,drop_minute,fallback,17,0,0,0,17,0
+September Belfort,nominal,drop_minute,same_calls_raw,17,0,0,0,17,0
+September Belfort,nominal,drop_minute,trusted,17,0,0,0,17,0
+September Belfort,nominal,drop_minute,prefix_only,17,0,0,0,17,0
+September Belfort,nominal,drop_day,split,17,0,0,0,17,0
+September Belfort,nominal,drop_day,split_legacy,17,0,0,0,17,0
+September Belfort,nominal,drop_day,suffix_raw,17,0,0,0,17,0
+September Belfort,nominal,drop_day,fallback,17,0,0,0,17,0
+September Belfort,nominal,drop_day,same_calls_raw,17,0,0,0,17,0
+September Belfort,nominal,drop_day,trusted,17,0,0,0,17,0
+September Belfort,nominal,drop_day,prefix_only,17,0,0,0,17,0
+September Belfort,nominal,wrong_slot,split,17,0,0,0,17,0
+September Belfort,nominal,wrong_slot,split_legacy,17,0,0,0,17,0
+September Belfort,nominal,wrong_slot,suffix_raw,17,0,0,0,17,0
+September Belfort,nominal,wrong_slot,fallback,17,0,0,0,17,0
+September Belfort,nominal,wrong_slot,same_calls_raw,17,0,0,0,17,0
+September Belfort,nominal,wrong_slot,trusted,17,0,0,0,17,0
+September Belfort,nominal,wrong_slot,prefix_only,17,0,0,0,17,0
+September Belfort,nominal,reverse,split,17,0,0,0,17,0
+September Belfort,nominal,reverse,split_legacy,17,0,0,0,17,0
+September Belfort,nominal,reverse,suffix_raw,17,0,0,0,17,0
+September Belfort,nominal,reverse,fallback,17,0,0,0,17,0
+September Belfort,nominal,reverse,same_calls_raw,17,0,0,0,17,0
+September Belfort,nominal,reverse,trusted,17,0,0,0,17,0
+September Belfort,nominal,reverse,prefix_only,17,0,0,0,17,0
+September London,nominal,present,split,17,17,17,0,0,17
+September London,nominal,present,split_legacy,17,17,17,0,0,17
+September London,nominal,present,suffix_raw,17,17,17,0,0,17
+September London,nominal,present,fallback,17,17,17,0,0,17
+September London,nominal,present,same_calls_raw,17,17,17,0,0,17
+September London,nominal,present,trusted,17,17,17,0,0,17
+September London,nominal,present,prefix_only,17,17,17,0,0,17
+September London,common_minus10,present,split,17,17,0,17,0,17
+September London,common_minus10,present,split_legacy,17,17,17,0,0,17
+September London,common_minus10,present,suffix_raw,17,17,0,17,0,17
+September London,common_minus10,present,fallback,17,17,17,0,0,17
+September London,common_minus10,present,same_calls_raw,17,17,0,17,0,17
+September London,common_minus10,present,trusted,17,17,17,0,0,17
+September London,common_minus10,present,prefix_only,17,17,17,0,0,17
+September London,common_plus10,present,split,17,17,0,17,0,17
+September London,common_plus10,present,split_legacy,17,17,17,0,0,17
+September London,common_plus10,present,suffix_raw,17,17,0,17,0,17
+September London,common_plus10,present,fallback,17,17,17,0,0,17
+September London,common_plus10,present,same_calls_raw,17,17,0,17,0,17
+September London,common_plus10,present,trusted,17,17,17,0,0,17
+September London,common_plus10,present,prefix_only,17,17,17,0,0,17
+September London,jump_minus10,present,split,17,17,0,17,0,17
+September London,jump_minus10,present,split_legacy,17,17,0,17,0,17
+September London,jump_minus10,present,suffix_raw,17,17,0,17,0,17
+September London,jump_minus10,present,fallback,17,17,0,17,0,17
+September London,jump_minus10,present,same_calls_raw,17,17,0,17,0,17
+September London,jump_minus10,present,trusted,17,17,0,17,0,17
+September London,jump_minus10,present,prefix_only,17,17,17,0,0,17
+September London,jump_plus10,present,split,17,17,0,17,0,17
+September London,jump_plus10,present,split_legacy,17,17,0,17,0,17
+September London,jump_plus10,present,suffix_raw,17,17,0,17,0,17
+September London,jump_plus10,present,fallback,17,17,0,17,0,17
+September London,jump_plus10,present,same_calls_raw,17,17,0,17,0,17
+September London,jump_plus10,present,trusted,17,17,0,17,0,17
+September London,jump_plus10,present,prefix_only,17,17,17,0,0,17
+September London,nominal,drop_minute,split,17,0,0,0,17,17
+September London,nominal,drop_minute,split_legacy,17,0,0,0,17,17
+September London,nominal,drop_minute,suffix_raw,17,0,0,0,17,17
+September London,nominal,drop_minute,fallback,17,0,0,0,17,17
+September London,nominal,drop_minute,same_calls_raw,17,0,0,0,17,17
+September London,nominal,drop_minute,trusted,17,0,0,0,17,17
+September London,nominal,drop_minute,prefix_only,17,17,0,17,0,17
+September London,nominal,drop_day,split,17,0,0,0,17,0
+September London,nominal,drop_day,split_legacy,17,0,0,0,17,0
+September London,nominal,drop_day,suffix_raw,17,0,0,0,17,0
+September London,nominal,drop_day,fallback,17,0,0,0,17,0
+September London,nominal,drop_day,same_calls_raw,17,0,0,0,17,0
+September London,nominal,drop_day,trusted,17,0,0,0,17,0
+September London,nominal,drop_day,prefix_only,17,0,0,0,17,0
+September London,nominal,wrong_slot,split,17,17,0,17,0,17
+September London,nominal,wrong_slot,split_legacy,17,17,0,17,0,17
+September London,nominal,wrong_slot,suffix_raw,17,0,0,0,17,17
+September London,nominal,wrong_slot,fallback,17,0,0,0,17,17
+September London,nominal,wrong_slot,same_calls_raw,17,0,0,0,17,17
+September London,nominal,wrong_slot,trusted,17,0,0,0,17,17
+September London,nominal,wrong_slot,prefix_only,17,17,0,17,0,17
+September London,nominal,reverse,split,17,0,0,0,17,17
+September London,nominal,reverse,split_legacy,17,0,0,0,17,17
+September London,nominal,reverse,suffix_raw,17,0,0,0,17,17
+September London,nominal,reverse,fallback,17,0,0,0,17,17
+September London,nominal,reverse,same_calls_raw,17,0,0,0,17,17
+September London,nominal,reverse,trusted,17,0,0,0,17,17
+September London,nominal,reverse,prefix_only,17,17,0,17,0,17
+December Saft,nominal,present,split,19,2,2,0,17,0
+December Saft,nominal,present,split_legacy,19,2,2,0,17,0
+December Saft,nominal,present,suffix_raw,19,1,1,0,18,0
+December Saft,nominal,present,fallback,19,1,1,0,18,0
+December Saft,nominal,present,same_calls_raw,19,0,0,0,19,0
+December Saft,nominal,present,trusted,19,0,0,0,19,0
+December Saft,nominal,present,prefix_only,19,0,0,0,19,0
+December Saft,common_minus10,present,split,19,2,0,2,17,0
+December Saft,common_minus10,present,split_legacy,19,2,0,2,17,0
+December Saft,common_minus10,present,suffix_raw,19,1,0,1,18,0
+December Saft,common_minus10,present,fallback,19,1,0,1,18,0
+December Saft,common_minus10,present,same_calls_raw,19,0,0,0,19,0
+December Saft,common_minus10,present,trusted,19,0,0,0,19,0
+December Saft,common_minus10,present,prefix_only,19,0,0,0,19,0
+December Saft,common_plus10,present,split,19,2,0,2,17,0
+December Saft,common_plus10,present,split_legacy,19,2,0,2,17,0
+December Saft,common_plus10,present,suffix_raw,19,1,0,1,18,0
+December Saft,common_plus10,present,fallback,19,1,0,1,18,0
+December Saft,common_plus10,present,same_calls_raw,19,0,0,0,19,0
+December Saft,common_plus10,present,trusted,19,0,0,0,19,0
+December Saft,common_plus10,present,prefix_only,19,0,0,0,19,0
+December Saft,jump_minus10,present,split,19,2,0,2,17,0
+December Saft,jump_minus10,present,split_legacy,19,2,0,2,17,0
+December Saft,jump_minus10,present,suffix_raw,19,1,0,1,18,0
+December Saft,jump_minus10,present,fallback,19,1,0,1,18,0
+December Saft,jump_minus10,present,same_calls_raw,19,0,0,0,19,0
+December Saft,jump_minus10,present,trusted,19,0,0,0,19,0
+December Saft,jump_minus10,present,prefix_only,19,0,0,0,19,0
+December Saft,jump_plus10,present,split,19,2,0,2,17,0
+December Saft,jump_plus10,present,split_legacy,19,2,0,2,17,0
+December Saft,jump_plus10,present,suffix_raw,19,1,0,1,18,0
+December Saft,jump_plus10,present,fallback,19,1,0,1,18,0
+December Saft,jump_plus10,present,same_calls_raw,19,0,0,0,19,0
+December Saft,jump_plus10,present,trusted,19,0,0,0,19,0
+December Saft,jump_plus10,present,prefix_only,19,0,0,0,19,0
+December Saft,nominal,drop_minute,split,19,0,0,0,19,0
+December Saft,nominal,drop_minute,split_legacy,19,0,0,0,19,0
+December Saft,nominal,drop_minute,suffix_raw,19,0,0,0,19,0
+December Saft,nominal,drop_minute,fallback,19,0,0,0,19,0
+December Saft,nominal,drop_minute,same_calls_raw,19,0,0,0,19,0
+December Saft,nominal,drop_minute,trusted,19,0,0,0,19,0
+December Saft,nominal,drop_minute,prefix_only,19,0,0,0,19,0
+December Saft,nominal,drop_day,split,19,0,0,0,19,0
+December Saft,nominal,drop_day,split_legacy,19,0,0,0,19,0
+December Saft,nominal,drop_day,suffix_raw,19,0,0,0,19,0
+December Saft,nominal,drop_day,fallback,19,0,0,0,19,0
+December Saft,nominal,drop_day,same_calls_raw,19,0,0,0,19,0
+December Saft,nominal,drop_day,trusted,19,0,0,0,19,0
+December Saft,nominal,drop_day,prefix_only,19,0,0,0,19,0
+December Saft,nominal,wrong_slot,split,19,2,0,2,17,0
+December Saft,nominal,wrong_slot,split_legacy,19,2,0,2,17,0
+December Saft,nominal,wrong_slot,suffix_raw,19,0,0,0,19,0
+December Saft,nominal,wrong_slot,fallback,19,0,0,0,19,0
+December Saft,nominal,wrong_slot,same_calls_raw,19,0,0,0,19,0
+December Saft,nominal,wrong_slot,trusted,19,0,0,0,19,0
+December Saft,nominal,wrong_slot,prefix_only,19,0,0,0,19,0
+December Saft,nominal,reverse,split,19,0,0,0,19,0
+December Saft,nominal,reverse,split_legacy,19,0,0,0,19,0
+December Saft,nominal,reverse,suffix_raw,19,0,0,0,19,0
+December Saft,nominal,reverse,fallback,19,0,0,0,19,0
+December Saft,nominal,reverse,same_calls_raw,19,0,0,0,19,0
+December Saft,nominal,reverse,trusted,19,0,0,0,19,0
+December Saft,nominal,reverse,prefix_only,19,0,0,0,19,0
+Jan19,nominal,present,split,40,5,5,0,35,40
+2019,nominal,present,split,62,26,26,0,36,62
+Jan19,nominal,present,split_legacy,40,5,5,0,35,40
+2019,nominal,present,split_legacy,62,26,26,0,36,62
+Jan19,nominal,present,suffix_raw,40,22,22,0,18,40
+2019,nominal,present,suffix_raw,62,43,43,0,19,62
+Jan19,nominal,present,fallback,40,22,22,0,18,40
+2019,nominal,present,fallback,62,43,43,0,19,62
+Jan19,nominal,present,same_calls_raw,40,22,22,0,18,40
+2019,nominal,present,same_calls_raw,62,43,43,0,19,62
+Jan19,nominal,present,trusted,40,22,22,0,18,40
+2019,nominal,present,trusted,62,43,43,0,19,62
+Jan19,nominal,present,prefix_only,40,40,40,0,0,40
+2019,nominal,present,prefix_only,62,62,62,0,0,62
+Jan19,common_minus10,present,split,40,5,0,5,35,40
+2019,common_minus10,present,split,62,26,3,23,36,62
+Jan19,common_minus10,present,split_legacy,40,5,0,5,35,40
+2019,common_minus10,present,split_legacy,62,26,21,5,36,62
+Jan19,common_minus10,present,suffix_raw,40,22,2,20,18,40
+2019,common_minus10,present,suffix_raw,62,43,5,38,19,62
+Jan19,common_minus10,present,fallback,40,22,22,0,18,40
+2019,common_minus10,present,fallback,62,43,43,0,19,62
+Jan19,common_minus10,present,same_calls_raw,40,22,2,20,18,40
+2019,common_minus10,present,same_calls_raw,62,43,5,38,19,62
+Jan19,common_minus10,present,trusted,40,22,22,0,18,40
+2019,common_minus10,present,trusted,62,43,43,0,19,62
+Jan19,common_minus10,present,prefix_only,40,40,40,0,0,40
+2019,common_minus10,present,prefix_only,62,62,62,0,0,62
+Jan19,common_plus10,present,split,40,5,0,5,35,40
+2019,common_plus10,present,split,62,26,0,26,36,62
+Jan19,common_plus10,present,split_legacy,40,5,0,5,35,40
+2019,common_plus10,present,split_legacy,62,26,21,5,36,62
+Jan19,common_plus10,present,suffix_raw,40,22,0,22,18,40
+2019,common_plus10,present,suffix_raw,62,43,0,43,19,62
+Jan19,common_plus10,present,fallback,40,22,22,0,18,40
+2019,common_plus10,present,fallback,62,43,43,0,19,62
+Jan19,common_plus10,present,same_calls_raw,40,22,0,22,18,40
+2019,common_plus10,present,same_calls_raw,62,43,0,43,19,62
+Jan19,common_plus10,present,trusted,40,22,22,0,18,40
+2019,common_plus10,present,trusted,62,43,43,0,19,62
+Jan19,common_plus10,present,prefix_only,40,40,40,0,0,40
+2019,common_plus10,present,prefix_only,62,62,62,0,0,62
+Jan19,jump_minus10,present,split,40,5,0,5,35,40
+2019,jump_minus10,present,split,62,26,3,23,36,62
+Jan19,jump_minus10,present,split_legacy,40,5,0,5,35,40
+2019,jump_minus10,present,split_legacy,62,26,0,26,36,62
+Jan19,jump_minus10,present,suffix_raw,40,22,2,20,18,40
+2019,jump_minus10,present,suffix_raw,62,43,5,38,19,62
+Jan19,jump_minus10,present,fallback,40,22,0,22,18,40
+2019,jump_minus10,present,fallback,62,43,0,43,19,62
+Jan19,jump_minus10,present,same_calls_raw,40,22,2,20,18,40
+2019,jump_minus10,present,same_calls_raw,62,43,5,38,19,62
+Jan19,jump_minus10,present,trusted,40,22,0,22,18,40
+2019,jump_minus10,present,trusted,62,43,0,43,19,62
+Jan19,jump_minus10,present,prefix_only,40,40,40,0,0,40
+2019,jump_minus10,present,prefix_only,62,62,62,0,0,62
+Jan19,jump_plus10,present,split,40,5,0,5,35,40
+2019,jump_plus10,present,split,62,26,0,26,36,62
+Jan19,jump_plus10,present,split_legacy,40,5,0,5,35,40
+2019,jump_plus10,present,split_legacy,62,26,0,26,36,62
+Jan19,jump_plus10,present,suffix_raw,40,22,0,22,18,40
+2019,jump_plus10,present,suffix_raw,62,43,0,43,19,62
+Jan19,jump_plus10,present,fallback,40,22,0,22,18,40
+2019,jump_plus10,present,fallback,62,43,0,43,19,62
+Jan19,jump_plus10,present,same_calls_raw,40,22,0,22,18,40
+2019,jump_plus10,present,same_calls_raw,62,43,0,43,19,62
+Jan19,jump_plus10,present,trusted,40,22,0,22,18,40
+2019,jump_plus10,present,trusted,62,43,0,43,19,62
+Jan19,jump_plus10,present,prefix_only,40,40,40,0,0,40
+2019,jump_plus10,present,prefix_only,62,62,62,0,0,62
+Jan19,nominal,drop_minute,split,40,0,0,0,40,40
+2019,nominal,drop_minute,split,62,0,0,0,62,62
+Jan19,nominal,drop_minute,split_legacy,40,0,0,0,40,40
+2019,nominal,drop_minute,split_legacy,62,0,0,0,62,62
+Jan19,nominal,drop_minute,suffix_raw,40,0,0,0,40,40
+2019,nominal,drop_minute,suffix_raw,62,0,0,0,62,62
+Jan19,nominal,drop_minute,fallback,40,0,0,0,40,40
+2019,nominal,drop_minute,fallback,62,0,0,0,62,62
+Jan19,nominal,drop_minute,same_calls_raw,40,0,0,0,40,40
+2019,nominal,drop_minute,same_calls_raw,62,0,0,0,62,62
+Jan19,nominal,drop_minute,trusted,40,0,0,0,40,40
+2019,nominal,drop_minute,trusted,62,0,0,0,62,62
+Jan19,nominal,drop_minute,prefix_only,40,40,0,40,0,40
+2019,nominal,drop_minute,prefix_only,62,62,0,62,0,62
+Jan19,nominal,drop_day,split,40,0,0,0,40,0
+2019,nominal,drop_day,split,62,0,0,0,62,0
+Jan19,nominal,drop_day,split_legacy,40,0,0,0,40,0
+2019,nominal,drop_day,split_legacy,62,0,0,0,62,0
+Jan19,nominal,drop_day,suffix_raw,40,0,0,0,40,0
+2019,nominal,drop_day,suffix_raw,62,0,0,0,62,0
+Jan19,nominal,drop_day,fallback,40,0,0,0,40,0
+2019,nominal,drop_day,fallback,62,0,0,0,62,0
+Jan19,nominal,drop_day,same_calls_raw,40,0,0,0,40,0
+2019,nominal,drop_day,same_calls_raw,62,0,0,0,62,0
+Jan19,nominal,drop_day,trusted,40,0,0,0,40,0
+2019,nominal,drop_day,trusted,62,0,0,0,62,0
+Jan19,nominal,drop_day,prefix_only,40,0,0,0,40,0
+2019,nominal,drop_day,prefix_only,62,0,0,0,62,0
+Jan19,nominal,wrong_slot,split,40,5,0,5,35,40
+2019,nominal,wrong_slot,split,62,26,0,26,36,62
+Jan19,nominal,wrong_slot,split_legacy,40,5,0,5,35,40
+2019,nominal,wrong_slot,split_legacy,62,26,0,26,36,62
+Jan19,nominal,wrong_slot,suffix_raw,40,0,0,0,40,40
+2019,nominal,wrong_slot,suffix_raw,62,0,0,0,62,62
+Jan19,nominal,wrong_slot,fallback,40,0,0,0,40,40
+2019,nominal,wrong_slot,fallback,62,0,0,0,62,62
+Jan19,nominal,wrong_slot,same_calls_raw,40,0,0,0,40,40
+2019,nominal,wrong_slot,same_calls_raw,62,0,0,0,62,62
+Jan19,nominal,wrong_slot,trusted,40,0,0,0,40,40
+2019,nominal,wrong_slot,trusted,62,0,0,0,62,62
+Jan19,nominal,wrong_slot,prefix_only,40,40,0,40,0,40
+2019,nominal,wrong_slot,prefix_only,62,62,0,62,0,62
+Jan19,nominal,reverse,split,40,0,0,0,40,40
+2019,nominal,reverse,split,62,0,0,0,62,62
+Jan19,nominal,reverse,split_legacy,40,0,0,0,40,40
+2019,nominal,reverse,split_legacy,62,0,0,0,62,62
+Jan19,nominal,reverse,suffix_raw,40,0,0,0,40,40
+2019,nominal,reverse,suffix_raw,62,0,0,0,62,62
+Jan19,nominal,reverse,fallback,40,0,0,0,40,40
+2019,nominal,reverse,fallback,62,0,0,0,62,62
+Jan19,nominal,reverse,same_calls_raw,40,0,0,0,40,40
+2019,nominal,reverse,same_calls_raw,62,0,0,0,62,62
+Jan19,nominal,reverse,trusted,40,0,0,0,40,40
+2019,nominal,reverse,trusted,62,0,0,0,62,62
+Jan19,nominal,reverse,prefix_only,40,40,0,40,0,40
+2019,nominal,reverse,prefix_only,62,62,0,62,0,62
+Apr19,nominal,present,split,22,21,21,0,1,22
+Apr19,nominal,present,split_legacy,22,21,21,0,1,22
+Apr19,nominal,present,suffix_raw,22,21,21,0,1,22
+Apr19,nominal,present,fallback,22,21,21,0,1,22
+Apr19,nominal,present,same_calls_raw,22,21,21,0,1,22
+Apr19,nominal,present,trusted,22,21,21,0,1,22
+Apr19,nominal,present,prefix_only,22,22,22,0,0,22
+Apr19,common_minus10,present,split,22,21,3,18,1,22
+Apr19,common_minus10,present,split_legacy,22,21,21,0,1,22
+Apr19,common_minus10,present,suffix_raw,22,21,3,18,1,22
+Apr19,common_minus10,present,fallback,22,21,21,0,1,22
+Apr19,common_minus10,present,same_calls_raw,22,21,3,18,1,22
+Apr19,common_minus10,present,trusted,22,21,21,0,1,22
+Apr19,common_minus10,present,prefix_only,22,22,22,0,0,22
+Apr19,common_plus10,present,split,22,21,0,21,1,22
+Apr19,common_plus10,present,split_legacy,22,21,21,0,1,22
+Apr19,common_plus10,present,suffix_raw,22,21,0,21,1,22
+Apr19,common_plus10,present,fallback,22,21,21,0,1,22
+Apr19,common_plus10,present,same_calls_raw,22,21,0,21,1,22
+Apr19,common_plus10,present,trusted,22,21,21,0,1,22
+Apr19,common_plus10,present,prefix_only,22,22,22,0,0,22
+Apr19,jump_minus10,present,split,22,21,3,18,1,22
+Apr19,jump_minus10,present,split_legacy,22,21,0,21,1,22
+Apr19,jump_minus10,present,suffix_raw,22,21,3,18,1,22
+Apr19,jump_minus10,present,fallback,22,21,0,21,1,22
+Apr19,jump_minus10,present,same_calls_raw,22,21,3,18,1,22
+Apr19,jump_minus10,present,trusted,22,21,0,21,1,22
+Apr19,jump_minus10,present,prefix_only,22,22,22,0,0,22
+Apr19,jump_plus10,present,split,22,21,0,21,1,22
+Apr19,jump_plus10,present,split_legacy,22,21,0,21,1,22
+Apr19,jump_plus10,present,suffix_raw,22,21,0,21,1,22
+Apr19,jump_plus10,present,fallback,22,21,0,21,1,22
+Apr19,jump_plus10,present,same_calls_raw,22,21,0,21,1,22
+Apr19,jump_plus10,present,trusted,22,21,0,21,1,22
+Apr19,jump_plus10,present,prefix_only,22,22,22,0,0,22
+Apr19,nominal,drop_minute,split,22,0,0,0,22,22
+Apr19,nominal,drop_minute,split_legacy,22,0,0,0,22,22
+Apr19,nominal,drop_minute,suffix_raw,22,0,0,0,22,22
+Apr19,nominal,drop_minute,fallback,22,0,0,0,22,22
+Apr19,nominal,drop_minute,same_calls_raw,22,0,0,0,22,22
+Apr19,nominal,drop_minute,trusted,22,0,0,0,22,22
+Apr19,nominal,drop_minute,prefix_only,22,22,0,22,0,22
+Apr19,nominal,drop_day,split,22,0,0,0,22,0
+Apr19,nominal,drop_day,split_legacy,22,0,0,0,22,0
+Apr19,nominal,drop_day,suffix_raw,22,0,0,0,22,0
+Apr19,nominal,drop_day,fallback,22,0,0,0,22,0
+Apr19,nominal,drop_day,same_calls_raw,22,0,0,0,22,0
+Apr19,nominal,drop_day,trusted,22,0,0,0,22,0
+Apr19,nominal,drop_day,prefix_only,22,0,0,0,22,0
+Apr19,nominal,wrong_slot,split,22,21,0,21,1,22
+Apr19,nominal,wrong_slot,split_legacy,22,21,0,21,1,22
+Apr19,nominal,wrong_slot,suffix_raw,22,0,0,0,22,22
+Apr19,nominal,wrong_slot,fallback,22,0,0,0,22,22
+Apr19,nominal,wrong_slot,same_calls_raw,22,0,0,0,22,22
+Apr19,nominal,wrong_slot,trusted,22,0,0,0,22,22
+Apr19,nominal,wrong_slot,prefix_only,22,22,0,22,0,22
+Apr19,nominal,reverse,split,22,0,0,0,22,22
+Apr19,nominal,reverse,split_legacy,22,0,0,0,22,22
+Apr19,nominal,reverse,suffix_raw,22,0,0,0,22,22
+Apr19,nominal,reverse,fallback,22,0,0,0,22,22
+Apr19,nominal,reverse,same_calls_raw,22,0,0,0,22,22
+Apr19,nominal,reverse,trusted,22,0,0,0,22,22
+Apr19,nominal,reverse,prefix_only,22,22,0,22,0,22
+Jan meter,nominal,present,split,10,3,3,0,7,10
+2021,nominal,present,split,50,10,4,6,40,50
+Jan meter,nominal,present,split_legacy,10,3,3,0,7,10
+2021,nominal,present,split_legacy,50,10,10,0,40,50
+Jan meter,nominal,present,suffix_raw,10,3,3,0,7,10
+2021,nominal,present,suffix_raw,50,31,15,16,19,50
+Jan meter,nominal,present,fallback,10,3,3,0,7,10
+2021,nominal,present,fallback,50,31,31,0,19,50
+Jan meter,nominal,present,same_calls_raw,10,3,3,0,7,10
+2021,nominal,present,same_calls_raw,50,31,15,16,19,50
+Jan meter,nominal,present,trusted,10,3,3,0,7,10
+2021,nominal,present,trusted,50,31,31,0,19,50
+Jan meter,nominal,present,prefix_only,10,10,10,0,0,10
+2021,nominal,present,prefix_only,50,50,50,0,0,50
+Jan meter,common_minus10,present,split,10,3,0,3,7,10
+2021,common_minus10,present,split,50,10,7,3,40,50
+Jan meter,common_minus10,present,split_legacy,10,3,3,0,7,10
+2021,common_minus10,present,split_legacy,50,10,10,0,40,50
+Jan meter,common_minus10,present,suffix_raw,10,3,0,3,7,10
+2021,common_minus10,present,suffix_raw,50,31,25,6,19,50
+Jan meter,common_minus10,present,fallback,10,3,3,0,7,10
+2021,common_minus10,present,fallback,50,31,31,0,19,50
+Jan meter,common_minus10,present,same_calls_raw,10,3,0,3,7,10
+2021,common_minus10,present,same_calls_raw,50,31,25,6,19,50
+Jan meter,common_minus10,present,trusted,10,3,3,0,7,10
+2021,common_minus10,present,trusted,50,31,31,0,19,50
+Jan meter,common_minus10,present,prefix_only,10,10,10,0,0,10
+2021,common_minus10,present,prefix_only,50,50,50,0,0,50
+Jan meter,common_plus10,present,split,10,3,0,3,7,10
+2021,common_plus10,present,split,50,10,0,10,40,10
+Jan meter,common_plus10,present,split_legacy,10,3,3,0,7,10
+2021,common_plus10,present,split_legacy,50,10,3,7,40,10
+Jan meter,common_plus10,present,suffix_raw,10,3,0,3,7,10
+2021,common_plus10,present,suffix_raw,50,31,0,31,19,10
+Jan meter,common_plus10,present,fallback,10,3,3,0,7,10
+2021,common_plus10,present,fallback,50,31,3,28,19,10
+Jan meter,common_plus10,present,same_calls_raw,10,3,0,3,7,10
+2021,common_plus10,present,same_calls_raw,50,3,0,3,47,10
+Jan meter,common_plus10,present,trusted,10,3,3,0,7,10
+2021,common_plus10,present,trusted,50,3,3,0,47,10
+Jan meter,common_plus10,present,prefix_only,10,10,10,0,0,10
+2021,common_plus10,present,prefix_only,50,10,10,0,40,10
+Jan meter,jump_minus10,present,split,10,3,0,3,7,10
+2021,jump_minus10,present,split,50,10,7,3,40,50
+Jan meter,jump_minus10,present,split_legacy,10,3,0,3,7,10
+2021,jump_minus10,present,split_legacy,50,10,1,9,40,50
+Jan meter,jump_minus10,present,suffix_raw,10,3,0,3,7,10
+2021,jump_minus10,present,suffix_raw,50,31,25,6,19,50
+Jan meter,jump_minus10,present,fallback,10,3,0,3,7,10
+2021,jump_minus10,present,fallback,50,31,0,31,19,50
+Jan meter,jump_minus10,present,same_calls_raw,10,3,0,3,7,10
+2021,jump_minus10,present,same_calls_raw,50,31,25,6,19,50
+Jan meter,jump_minus10,present,trusted,10,3,0,3,7,10
+2021,jump_minus10,present,trusted,50,31,0,31,19,50
+Jan meter,jump_minus10,present,prefix_only,10,10,10,0,0,10
+2021,jump_minus10,present,prefix_only,50,50,50,0,0,50
+Jan meter,jump_plus10,present,split,10,3,0,3,7,10
+2021,jump_plus10,present,split,50,10,0,10,40,50
+Jan meter,jump_plus10,present,split_legacy,10,3,0,3,7,10
+2021,jump_plus10,present,split_legacy,50,10,0,10,40,50
+Jan meter,jump_plus10,present,suffix_raw,10,3,0,3,7,10
+2021,jump_plus10,present,suffix_raw,50,31,0,31,19,50
+Jan meter,jump_plus10,present,fallback,10,3,0,3,7,10
+2021,jump_plus10,present,fallback,50,31,0,31,19,50
+Jan meter,jump_plus10,present,same_calls_raw,10,3,0,3,7,10
+2021,jump_plus10,present,same_calls_raw,50,31,0,31,19,50
+Jan meter,jump_plus10,present,trusted,10,3,0,3,7,10
+2021,jump_plus10,present,trusted,50,31,0,31,19,50
+Jan meter,jump_plus10,present,prefix_only,10,10,10,0,0,10
+2021,jump_plus10,present,prefix_only,50,50,50,0,0,50
+Jan meter,nominal,drop_minute,split,10,0,0,0,10,10
+2021,nominal,drop_minute,split,50,0,0,0,50,50
+Jan meter,nominal,drop_minute,split_legacy,10,0,0,0,10,10
+2021,nominal,drop_minute,split_legacy,50,0,0,0,50,50
+Jan meter,nominal,drop_minute,suffix_raw,10,0,0,0,10,10
+2021,nominal,drop_minute,suffix_raw,50,0,0,0,50,50
+Jan meter,nominal,drop_minute,fallback,10,0,0,0,10,10
+2021,nominal,drop_minute,fallback,50,0,0,0,50,50
+Jan meter,nominal,drop_minute,same_calls_raw,10,0,0,0,10,10
+2021,nominal,drop_minute,same_calls_raw,50,0,0,0,50,50
+Jan meter,nominal,drop_minute,trusted,10,0,0,0,10,10
+2021,nominal,drop_minute,trusted,50,0,0,0,50,50
+Jan meter,nominal,drop_minute,prefix_only,10,10,0,10,0,10
+2021,nominal,drop_minute,prefix_only,50,50,0,50,0,50
+Jan meter,nominal,drop_day,split,10,0,0,0,10,0
+2021,nominal,drop_day,split,50,0,0,0,50,0
+Jan meter,nominal,drop_day,split_legacy,10,0,0,0,10,0
+2021,nominal,drop_day,split_legacy,50,0,0,0,50,0
+Jan meter,nominal,drop_day,suffix_raw,10,0,0,0,10,0
+2021,nominal,drop_day,suffix_raw,50,0,0,0,50,0
+Jan meter,nominal,drop_day,fallback,10,0,0,0,10,0
+2021,nominal,drop_day,fallback,50,0,0,0,50,0
+Jan meter,nominal,drop_day,same_calls_raw,10,0,0,0,10,0
+2021,nominal,drop_day,same_calls_raw,50,0,0,0,50,0
+Jan meter,nominal,drop_day,trusted,10,0,0,0,10,0
+2021,nominal,drop_day,trusted,50,0,0,0,50,0
+Jan meter,nominal,drop_day,prefix_only,10,0,0,0,10,0
+2021,nominal,drop_day,prefix_only,50,0,0,0,50,0
+Jan meter,nominal,wrong_slot,split,10,3,0,3,7,10
+2021,nominal,wrong_slot,split,50,10,0,10,40,50
+Jan meter,nominal,wrong_slot,split_legacy,10,3,0,3,7,10
+2021,nominal,wrong_slot,split_legacy,50,10,0,10,40,50
+Jan meter,nominal,wrong_slot,suffix_raw,10,3,0,3,7,10
+2021,nominal,wrong_slot,suffix_raw,50,3,0,3,47,50
+Jan meter,nominal,wrong_slot,fallback,10,3,0,3,7,10
+2021,nominal,wrong_slot,fallback,50,3,0,3,47,50
+Jan meter,nominal,wrong_slot,same_calls_raw,10,3,0,3,7,10
+2021,nominal,wrong_slot,same_calls_raw,50,3,0,3,47,50
+Jan meter,nominal,wrong_slot,trusted,10,3,0,3,7,10
+2021,nominal,wrong_slot,trusted,50,3,0,3,47,50
+Jan meter,nominal,wrong_slot,prefix_only,10,10,0,10,0,10
+2021,nominal,wrong_slot,prefix_only,50,50,0,50,0,50
+Jan meter,nominal,reverse,split,10,0,0,0,10,10
+2021,nominal,reverse,split,50,0,0,0,50,50
+Jan meter,nominal,reverse,split_legacy,10,0,0,0,10,10
+2021,nominal,reverse,split_legacy,50,0,0,0,50,50
+Jan meter,nominal,reverse,suffix_raw,10,0,0,0,10,10
+2021,nominal,reverse,suffix_raw,50,1,0,1,49,50
+Jan meter,nominal,reverse,fallback,10,0,0,0,10,10
+2021,nominal,reverse,fallback,50,1,0,1,49,50
+Jan meter,nominal,reverse,same_calls_raw,10,0,0,0,10,10
+2021,nominal,reverse,same_calls_raw,50,1,0,1,49,50
+Jan meter,nominal,reverse,trusted,10,0,0,0,10,10
+2021,nominal,reverse,trusted,50,1,0,1,49,50
+Jan meter,nominal,reverse,prefix_only,10,10,0,10,0,10
+2021,nominal,reverse,prefix_only,50,50,0,50,0,50
+May Rogowiec,nominal,present,split,16,6,0,6,10,16
+May Rogowiec,nominal,present,split_legacy,16,6,6,0,10,16
+May Rogowiec,nominal,present,suffix_raw,16,16,1,15,0,16
+May Rogowiec,nominal,present,fallback,16,16,16,0,0,16
+May Rogowiec,nominal,present,same_calls_raw,16,16,1,15,0,16
+May Rogowiec,nominal,present,trusted,16,16,16,0,0,16
+May Rogowiec,nominal,present,prefix_only,16,16,16,0,0,16
+May Rogowiec,common_minus10,present,split,16,6,6,0,10,16
+May Rogowiec,common_minus10,present,split_legacy,16,6,6,0,10,16
+May Rogowiec,common_minus10,present,suffix_raw,16,16,16,0,0,16
+May Rogowiec,common_minus10,present,fallback,16,16,16,0,0,16
+May Rogowiec,common_minus10,present,same_calls_raw,16,16,16,0,0,16
+May Rogowiec,common_minus10,present,trusted,16,16,16,0,0,16
+May Rogowiec,common_minus10,present,prefix_only,16,16,16,0,0,16
+May Rogowiec,common_plus10,present,split,16,6,0,6,10,0
+May Rogowiec,common_plus10,present,split_legacy,16,6,0,6,10,0
+May Rogowiec,common_plus10,present,suffix_raw,16,16,0,16,0,0
+May Rogowiec,common_plus10,present,fallback,16,16,0,16,0,0
+May Rogowiec,common_plus10,present,same_calls_raw,16,0,0,0,16,0
+May Rogowiec,common_plus10,present,trusted,16,0,0,0,16,0
+May Rogowiec,common_plus10,present,prefix_only,16,0,0,0,16,0
+May Rogowiec,jump_minus10,present,split,16,6,6,0,10,16
+May Rogowiec,jump_minus10,present,split_legacy,16,6,0,6,10,16
+May Rogowiec,jump_minus10,present,suffix_raw,16,16,16,0,0,16
+May Rogowiec,jump_minus10,present,fallback,16,16,0,16,0,16
+May Rogowiec,jump_minus10,present,same_calls_raw,16,16,16,0,0,16
+May Rogowiec,jump_minus10,present,trusted,16,16,0,16,0,16
+May Rogowiec,jump_minus10,present,prefix_only,16,16,16,0,0,16
+May Rogowiec,jump_plus10,present,split,16,6,0,6,10,16
+May Rogowiec,jump_plus10,present,split_legacy,16,6,0,6,10,16
+May Rogowiec,jump_plus10,present,suffix_raw,16,16,0,16,0,16
+May Rogowiec,jump_plus10,present,fallback,16,16,0,16,0,16
+May Rogowiec,jump_plus10,present,same_calls_raw,16,16,0,16,0,16
+May Rogowiec,jump_plus10,present,trusted,16,16,0,16,0,16
+May Rogowiec,jump_plus10,present,prefix_only,16,16,16,0,0,16
+May Rogowiec,nominal,drop_minute,split,16,0,0,0,16,16
+May Rogowiec,nominal,drop_minute,split_legacy,16,0,0,0,16,16
+May Rogowiec,nominal,drop_minute,suffix_raw,16,0,0,0,16,16
+May Rogowiec,nominal,drop_minute,fallback,16,0,0,0,16,16
+May Rogowiec,nominal,drop_minute,same_calls_raw,16,0,0,0,16,16
+May Rogowiec,nominal,drop_minute,trusted,16,0,0,0,16,16
+May Rogowiec,nominal,drop_minute,prefix_only,16,16,0,16,0,16
+May Rogowiec,nominal,drop_day,split,16,0,0,0,16,0
+May Rogowiec,nominal,drop_day,split_legacy,16,0,0,0,16,0
+May Rogowiec,nominal,drop_day,suffix_raw,16,0,0,0,16,0
+May Rogowiec,nominal,drop_day,fallback,16,0,0,0,16,0
+May Rogowiec,nominal,drop_day,same_calls_raw,16,0,0,0,16,0
+May Rogowiec,nominal,drop_day,trusted,16,0,0,0,16,0
+May Rogowiec,nominal,drop_day,prefix_only,16,0,0,0,16,0
+May Rogowiec,nominal,wrong_slot,split,16,6,0,6,10,16
+May Rogowiec,nominal,wrong_slot,split_legacy,16,6,0,6,10,16
+May Rogowiec,nominal,wrong_slot,suffix_raw,16,0,0,0,16,16
+May Rogowiec,nominal,wrong_slot,fallback,16,0,0,0,16,16
+May Rogowiec,nominal,wrong_slot,same_calls_raw,16,0,0,0,16,16
+May Rogowiec,nominal,wrong_slot,trusted,16,0,0,0,16,16
+May Rogowiec,nominal,wrong_slot,prefix_only,16,16,0,16,0,16
+May Rogowiec,nominal,reverse,split,16,0,0,0,16,16
+May Rogowiec,nominal,reverse,split_legacy,16,0,0,0,16,16
+May Rogowiec,nominal,reverse,suffix_raw,16,0,0,0,16,16
+May Rogowiec,nominal,reverse,fallback,16,0,0,0,16,16
+May Rogowiec,nominal,reverse,same_calls_raw,16,0,0,0,16,16
+May Rogowiec,nominal,reverse,trusted,16,0,0,0,16,16
+May Rogowiec,nominal,reverse,prefix_only,16,16,0,16,0,16
+July CE large,nominal,present,split,24,1,1,0,23,24
+July CE large,nominal,present,split_legacy,24,1,1,0,23,24
+July CE large,nominal,present,suffix_raw,24,12,11,1,12,24
+July CE large,nominal,present,fallback,24,12,12,0,12,24
+July CE large,nominal,present,same_calls_raw,24,12,11,1,12,24
+July CE large,nominal,present,trusted,24,12,12,0,12,24
+July CE large,nominal,present,prefix_only,24,24,24,0,0,24
+July CE large,common_minus10,present,split,24,1,1,0,23,24
+July CE large,common_minus10,present,split_legacy,24,1,1,0,23,24
+July CE large,common_minus10,present,suffix_raw,24,12,9,3,12,24
+July CE large,common_minus10,present,fallback,24,12,12,0,12,24
+July CE large,common_minus10,present,same_calls_raw,24,12,9,3,12,24
+July CE large,common_minus10,present,trusted,24,12,12,0,12,24
+July CE large,common_minus10,present,prefix_only,24,24,24,0,0,24
+July CE large,common_plus10,present,split,24,1,0,1,23,0
+July CE large,common_plus10,present,split_legacy,24,1,0,1,23,0
+July CE large,common_plus10,present,suffix_raw,24,12,0,12,12,0
+July CE large,common_plus10,present,fallback,24,12,0,12,12,0
+July CE large,common_plus10,present,same_calls_raw,24,0,0,0,24,0
+July CE large,common_plus10,present,trusted,24,0,0,0,24,0
+July CE large,common_plus10,present,prefix_only,24,0,0,0,24,0
+July CE large,jump_minus10,present,split,24,1,1,0,23,24
+July CE large,jump_minus10,present,split_legacy,24,1,1,0,23,24
+July CE large,jump_minus10,present,suffix_raw,24,12,9,3,12,24
+July CE large,jump_minus10,present,fallback,24,12,0,12,12,24
+July CE large,jump_minus10,present,same_calls_raw,24,12,9,3,12,24
+July CE large,jump_minus10,present,trusted,24,12,0,12,12,24
+July CE large,jump_minus10,present,prefix_only,24,24,24,0,0,24
+July CE large,jump_plus10,present,split,24,1,0,1,23,24
+July CE large,jump_plus10,present,split_legacy,24,1,0,1,23,24
+July CE large,jump_plus10,present,suffix_raw,24,12,0,12,12,24
+July CE large,jump_plus10,present,fallback,24,12,0,12,12,24
+July CE large,jump_plus10,present,same_calls_raw,24,12,0,12,12,24
+July CE large,jump_plus10,present,trusted,24,12,0,12,12,24
+July CE large,jump_plus10,present,prefix_only,24,24,24,0,0,24
+July CE large,nominal,drop_minute,split,24,0,0,0,24,24
+July CE large,nominal,drop_minute,split_legacy,24,0,0,0,24,24
+July CE large,nominal,drop_minute,suffix_raw,24,0,0,0,24,24
+July CE large,nominal,drop_minute,fallback,24,0,0,0,24,24
+July CE large,nominal,drop_minute,same_calls_raw,24,0,0,0,24,24
+July CE large,nominal,drop_minute,trusted,24,0,0,0,24,24
+July CE large,nominal,drop_minute,prefix_only,24,24,0,24,0,24
+July CE large,nominal,drop_day,split,24,0,0,0,24,0
+July CE large,nominal,drop_day,split_legacy,24,0,0,0,24,0
+July CE large,nominal,drop_day,suffix_raw,24,0,0,0,24,0
+July CE large,nominal,drop_day,fallback,24,0,0,0,24,0
+July CE large,nominal,drop_day,same_calls_raw,24,0,0,0,24,0
+July CE large,nominal,drop_day,trusted,24,0,0,0,24,0
+July CE large,nominal,drop_day,prefix_only,24,0,0,0,24,0
+July CE large,nominal,wrong_slot,split,24,1,0,1,23,24
+July CE large,nominal,wrong_slot,split_legacy,24,1,0,1,23,24
+July CE large,nominal,wrong_slot,suffix_raw,24,0,0,0,24,24
+July CE large,nominal,wrong_slot,fallback,24,0,0,0,24,24
+July CE large,nominal,wrong_slot,same_calls_raw,24,0,0,0,24,24
+July CE large,nominal,wrong_slot,trusted,24,0,0,0,24,24
+July CE large,nominal,wrong_slot,prefix_only,24,24,0,24,0,24
+July CE large,nominal,reverse,split,24,0,0,0,24,24
+July CE large,nominal,reverse,split_legacy,24,0,0,0,24,24
+July CE large,nominal,reverse,suffix_raw,24,1,0,1,23,24
+July CE large,nominal,reverse,fallback,24,1,0,1,23,24
+July CE large,nominal,reverse,same_calls_raw,24,1,0,1,23,24
+July CE large,nominal,reverse,trusted,24,1,0,1,23,24
+July CE large,nominal,reverse,prefix_only,24,24,0,24,0,24
+apr25,nominal,present,split,20,13,13,0,7,20
+apr25,nominal,present,split_legacy,20,13,13,0,7,20
+apr25,nominal,present,suffix_raw,20,20,20,0,0,20
+apr25,nominal,present,fallback,20,20,20,0,0,20
+apr25,nominal,present,same_calls_raw,20,20,20,0,0,20
+apr25,nominal,present,trusted,20,20,20,0,0,20
+apr25,nominal,present,prefix_only,20,20,20,0,0,20
+apr25,common_minus10,present,split,20,13,0,13,7,20
+apr25,common_minus10,present,split_legacy,20,13,13,0,7,20
+apr25,common_minus10,present,suffix_raw,20,20,0,20,0,20
+apr25,common_minus10,present,fallback,20,20,20,0,0,20
+apr25,common_minus10,present,same_calls_raw,20,20,0,20,0,20
+apr25,common_minus10,present,trusted,20,20,20,0,0,20
+apr25,common_minus10,present,prefix_only,20,20,20,0,0,20
+apr25,common_plus10,present,split,20,13,0,13,7,20
+apr25,common_plus10,present,split_legacy,20,13,13,0,7,20
+apr25,common_plus10,present,suffix_raw,20,20,0,20,0,20
+apr25,common_plus10,present,fallback,20,20,20,0,0,20
+apr25,common_plus10,present,same_calls_raw,20,20,0,20,0,20
+apr25,common_plus10,present,trusted,20,20,20,0,0,20
+apr25,common_plus10,present,prefix_only,20,20,20,0,0,20
+apr25,jump_minus10,present,split,20,13,0,13,7,20
+apr25,jump_minus10,present,split_legacy,20,13,0,13,7,20
+apr25,jump_minus10,present,suffix_raw,20,20,0,20,0,20
+apr25,jump_minus10,present,fallback,20,20,0,20,0,20
+apr25,jump_minus10,present,same_calls_raw,20,20,0,20,0,20
+apr25,jump_minus10,present,trusted,20,20,0,20,0,20
+apr25,jump_minus10,present,prefix_only,20,20,20,0,0,20
+apr25,jump_plus10,present,split,20,13,0,13,7,20
+apr25,jump_plus10,present,split_legacy,20,13,0,13,7,20
+apr25,jump_plus10,present,suffix_raw,20,20,0,20,0,20
+apr25,jump_plus10,present,fallback,20,20,0,20,0,20
+apr25,jump_plus10,present,same_calls_raw,20,20,0,20,0,20
+apr25,jump_plus10,present,trusted,20,20,0,20,0,20
+apr25,jump_plus10,present,prefix_only,20,20,20,0,0,20
+apr25,nominal,drop_minute,split,20,0,0,0,20,20
+apr25,nominal,drop_minute,split_legacy,20,0,0,0,20,20
+apr25,nominal,drop_minute,suffix_raw,20,0,0,0,20,20
+apr25,nominal,drop_minute,fallback,20,0,0,0,20,20
+apr25,nominal,drop_minute,same_calls_raw,20,0,0,0,20,20
+apr25,nominal,drop_minute,trusted,20,0,0,0,20,20
+apr25,nominal,drop_minute,prefix_only,20,20,0,20,0,20
+apr25,nominal,drop_day,split,20,0,0,0,20,0
+apr25,nominal,drop_day,split_legacy,20,0,0,0,20,0
+apr25,nominal,drop_day,suffix_raw,20,0,0,0,20,0
+apr25,nominal,drop_day,fallback,20,0,0,0,20,0
+apr25,nominal,drop_day,same_calls_raw,20,0,0,0,20,0
+apr25,nominal,drop_day,trusted,20,0,0,0,20,0
+apr25,nominal,drop_day,prefix_only,20,0,0,0,20,0
+apr25,nominal,wrong_slot,split,20,13,0,13,7,20
+apr25,nominal,wrong_slot,split_legacy,20,13,0,13,7,20
+apr25,nominal,wrong_slot,suffix_raw,20,0,0,0,20,20
+apr25,nominal,wrong_slot,fallback,20,0,0,0,20,20
+apr25,nominal,wrong_slot,same_calls_raw,20,0,0,0,20,20
+apr25,nominal,wrong_slot,trusted,20,0,0,0,20,20
+apr25,nominal,wrong_slot,prefix_only,20,20,0,20,0,20
+apr25,nominal,reverse,split,20,0,0,0,20,20
+apr25,nominal,reverse,split_legacy,20,0,0,0,20,20
+apr25,nominal,reverse,suffix_raw,20,1,0,1,19,20
+apr25,nominal,reverse,fallback,20,1,0,1,19,20
+apr25,nominal,reverse,same_calls_raw,20,1,0,1,19,20
+apr25,nominal,reverse,trusted,20,1,0,1,19,20
+apr25,nominal,reverse,prefix_only,20,20,0,20,0,20
+germany2016,nominal,present,split,50,0,0,0,50,0
+germany2016,nominal,present,split_legacy,50,0,0,0,50,0
+germany2016,nominal,present,suffix_raw,50,0,0,0,50,0
+germany2016,nominal,present,fallback,50,0,0,0,50,0
+germany2016,nominal,present,same_calls_raw,50,0,0,0,50,0
+germany2016,nominal,present,trusted,50,0,0,0,50,0
+germany2016,nominal,present,prefix_only,50,0,0,0,50,0
+germany2016,common_minus10,present,split,50,0,0,0,50,0
+germany2016,common_minus10,present,split_legacy,50,0,0,0,50,0
+germany2016,common_minus10,present,suffix_raw,50,0,0,0,50,0
+germany2016,common_minus10,present,fallback,50,0,0,0,50,0
+germany2016,common_minus10,present,same_calls_raw,50,0,0,0,50,0
+germany2016,common_minus10,present,trusted,50,0,0,0,50,0
+germany2016,common_minus10,present,prefix_only,50,0,0,0,50,0
+germany2016,common_plus10,present,split,50,0,0,0,50,0
+germany2016,common_plus10,present,split_legacy,50,0,0,0,50,0
+germany2016,common_plus10,present,suffix_raw,50,0,0,0,50,0
+germany2016,common_plus10,present,fallback,50,0,0,0,50,0
+germany2016,common_plus10,present,same_calls_raw,50,0,0,0,50,0
+germany2016,common_plus10,present,trusted,50,0,0,0,50,0
+germany2016,common_plus10,present,prefix_only,50,0,0,0,50,0
+germany2016,jump_minus10,present,split,50,0,0,0,50,0
+germany2016,jump_minus10,present,split_legacy,50,0,0,0,50,0
+germany2016,jump_minus10,present,suffix_raw,50,0,0,0,50,0
+germany2016,jump_minus10,present,fallback,50,0,0,0,50,0
+germany2016,jump_minus10,present,same_calls_raw,50,0,0,0,50,0
+germany2016,jump_minus10,present,trusted,50,0,0,0,50,0
+germany2016,jump_minus10,present,prefix_only,50,0,0,0,50,0
+germany2016,jump_plus10,present,split,50,0,0,0,50,0
+germany2016,jump_plus10,present,split_legacy,50,0,0,0,50,0
+germany2016,jump_plus10,present,suffix_raw,50,0,0,0,50,0
+germany2016,jump_plus10,present,fallback,50,0,0,0,50,0
+germany2016,jump_plus10,present,same_calls_raw,50,0,0,0,50,0
+germany2016,jump_plus10,present,trusted,50,0,0,0,50,0
+germany2016,jump_plus10,present,prefix_only,50,0,0,0,50,0
+germany2016,nominal,drop_minute,split,50,0,0,0,50,0
+germany2016,nominal,drop_minute,split_legacy,50,0,0,0,50,0
+germany2016,nominal,drop_minute,suffix_raw,50,0,0,0,50,0
+germany2016,nominal,drop_minute,fallback,50,0,0,0,50,0
+germany2016,nominal,drop_minute,same_calls_raw,50,0,0,0,50,0
+germany2016,nominal,drop_minute,trusted,50,0,0,0,50,0
+germany2016,nominal,drop_minute,prefix_only,50,0,0,0,50,0
+germany2016,nominal,drop_day,split,50,0,0,0,50,0
+germany2016,nominal,drop_day,split_legacy,50,0,0,0,50,0
+germany2016,nominal,drop_day,suffix_raw,50,0,0,0,50,0
+germany2016,nominal,drop_day,fallback,50,0,0,0,50,0
+germany2016,nominal,drop_day,same_calls_raw,50,0,0,0,50,0
+germany2016,nominal,drop_day,trusted,50,0,0,0,50,0
+germany2016,nominal,drop_day,prefix_only,50,0,0,0,50,0
+germany2016,nominal,wrong_slot,split,50,0,0,0,50,0
+germany2016,nominal,wrong_slot,split_legacy,50,0,0,0,50,0
+germany2016,nominal,wrong_slot,suffix_raw,50,0,0,0,50,0
+germany2016,nominal,wrong_slot,fallback,50,0,0,0,50,0
+germany2016,nominal,wrong_slot,same_calls_raw,50,0,0,0,50,0
+germany2016,nominal,wrong_slot,trusted,50,0,0,0,50,0
+germany2016,nominal,wrong_slot,prefix_only,50,0,0,0,50,0
+germany2016,nominal,reverse,split,50,0,0,0,50,0
+germany2016,nominal,reverse,split_legacy,50,0,0,0,50,0
+germany2016,nominal,reverse,suffix_raw,50,0,0,0,50,0
+germany2016,nominal,reverse,fallback,50,0,0,0,50,0
+germany2016,nominal,reverse,same_calls_raw,50,0,0,0,50,0
+germany2016,nominal,reverse,trusted,50,0,0,0,50,0
+germany2016,nominal,reverse,prefix_only,50,0,0,0,50,0
+may23,nominal,present,split,240,0,0,0,240,0
+may23,nominal,present,split_legacy,240,0,0,0,240,0
+may23,nominal,present,suffix_raw,240,0,0,0,240,0
+may23,nominal,present,fallback,240,0,0,0,240,0
+may23,nominal,present,same_calls_raw,240,0,0,0,240,0
+may23,nominal,present,trusted,240,0,0,0,240,0
+may23,nominal,present,prefix_only,240,0,0,0,240,0
+may23,common_minus10,present,split,240,0,0,0,240,0
+may23,common_minus10,present,split_legacy,240,0,0,0,240,0
+may23,common_minus10,present,suffix_raw,240,0,0,0,240,0
+may23,common_minus10,present,fallback,240,0,0,0,240,0
+may23,common_minus10,present,same_calls_raw,240,0,0,0,240,0
+may23,common_minus10,present,trusted,240,0,0,0,240,0
+may23,common_minus10,present,prefix_only,240,0,0,0,240,0
+may23,common_plus10,present,split,240,0,0,0,240,0
+may23,common_plus10,present,split_legacy,240,0,0,0,240,0
+may23,common_plus10,present,suffix_raw,240,0,0,0,240,0
+may23,common_plus10,present,fallback,240,0,0,0,240,0
+may23,common_plus10,present,same_calls_raw,240,0,0,0,240,0
+may23,common_plus10,present,trusted,240,0,0,0,240,0
+may23,common_plus10,present,prefix_only,240,0,0,0,240,0
+may23,jump_minus10,present,split,240,0,0,0,240,0
+may23,jump_minus10,present,split_legacy,240,0,0,0,240,0
+may23,jump_minus10,present,suffix_raw,240,0,0,0,240,0
+may23,jump_minus10,present,fallback,240,0,0,0,240,0
+may23,jump_minus10,present,same_calls_raw,240,0,0,0,240,0
+may23,jump_minus10,present,trusted,240,0,0,0,240,0
+may23,jump_minus10,present,prefix_only,240,0,0,0,240,0
+may23,jump_plus10,present,split,240,0,0,0,240,0
+may23,jump_plus10,present,split_legacy,240,0,0,0,240,0
+may23,jump_plus10,present,suffix_raw,240,0,0,0,240,0
+may23,jump_plus10,present,fallback,240,0,0,0,240,0
+may23,jump_plus10,present,same_calls_raw,240,0,0,0,240,0
+may23,jump_plus10,present,trusted,240,0,0,0,240,0
+may23,jump_plus10,present,prefix_only,240,0,0,0,240,0
+may23,nominal,drop_minute,split,240,0,0,0,240,0
+may23,nominal,drop_minute,split_legacy,240,0,0,0,240,0
+may23,nominal,drop_minute,suffix_raw,240,0,0,0,240,0
+may23,nominal,drop_minute,fallback,240,0,0,0,240,0
+may23,nominal,drop_minute,same_calls_raw,240,0,0,0,240,0
+may23,nominal,drop_minute,trusted,240,0,0,0,240,0
+may23,nominal,drop_minute,prefix_only,240,0,0,0,240,0
+may23,nominal,drop_day,split,240,0,0,0,240,0
+may23,nominal,drop_day,split_legacy,240,0,0,0,240,0
+may23,nominal,drop_day,suffix_raw,240,0,0,0,240,0
+may23,nominal,drop_day,fallback,240,0,0,0,240,0
+may23,nominal,drop_day,same_calls_raw,240,0,0,0,240,0
+may23,nominal,drop_day,trusted,240,0,0,0,240,0
+may23,nominal,drop_day,prefix_only,240,0,0,0,240,0
+may23,nominal,wrong_slot,split,240,0,0,0,240,0
+may23,nominal,wrong_slot,split_legacy,240,0,0,0,240,0
+may23,nominal,wrong_slot,suffix_raw,240,0,0,0,240,0
+may23,nominal,wrong_slot,fallback,240,0,0,0,240,0
+may23,nominal,wrong_slot,same_calls_raw,240,0,0,0,240,0
+may23,nominal,wrong_slot,trusted,240,0,0,0,240,0
+may23,nominal,wrong_slot,prefix_only,240,0,0,0,240,0
+may23,nominal,reverse,split,240,0,0,0,240,0
+may23,nominal,reverse,split_legacy,240,0,0,0,240,0
+may23,nominal,reverse,suffix_raw,240,0,0,0,240,0
+may23,nominal,reverse,fallback,240,0,0,0,240,0
+may23,nominal,reverse,same_calls_raw,240,0,0,0,240,0
+may23,nominal,reverse,trusted,240,0,0,0,240,0
+may23,nominal,reverse,prefix_only,240,0,0,0,240,0

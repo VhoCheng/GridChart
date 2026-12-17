@@ -1,0 +1,5 @@
+event,target,t,condition,donor,pred,start,selector,group,mode,current,current_start,voltage,voltage_start,joint,joint_start
+ISO1,Sub:9:Ln:20,120,paired,Sub:9:Ln:20,ISO1,120,aligned_stable,Sub:9:Ln:20|Sub:9:Ln:21,calibrated,Sub:9:Ln:20,120,Sub:9:Ln:20,120,Sub:9:Ln:20,120
+ISO1,Sub:9:Ln:20,120,missing,Sub:9:Ln:20,ISO1,120,aligned_stable,Sub:9:Ln:20|Sub:9:Ln:21,calibrated,,,,,,
+ISO1,Sub:9:Ln:20,120,swap_I,Sub:9:Ln:21,ISO1,120,aligned_stable,Sub:9:Ln:20|Sub:9:Ln:21,calibrated,Sub:9:Ln:21,120,Sub:9:Ln:20,120,,
+ISO1,Sub:9:Ln:20,120,swap_both,Sub:9:Ln:21,ISO1,120,aligned_stable,Sub:9:Ln:20|Sub:9:Ln:21,calibrated,Sub:9:Ln:21,120,Sub:9:Ln:21,120,Sub:9:Ln:21,120
