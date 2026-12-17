@@ -1,0 +1,6 @@
+current_swap,both_swapped,count
+conflict,agreement,30
+conflict,current_only,31
+current_only,agreement,31
+current_only,current_only,182
+voltage_only,voltage_only,4

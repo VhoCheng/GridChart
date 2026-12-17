@@ -1,0 +1,19 @@
+group,scenario,condition,method,n,called,correct,wrong,abstain,trusted_prefix
+Primary pooled,nominal,present,trusted_replay,172,114,114,0,58,153
+Primary pooled,nominal,present,two_clocks,172,111,111,0,61,153
+Primary pooled,common_minus10,present,trusted_replay,172,114,114,0,58,153
+Primary pooled,common_minus10,present,two_clocks,172,111,111,0,61,153
+Primary pooled,common_plus10,present,trusted_replay,172,86,86,0,86,113
+Primary pooled,common_plus10,present,two_clocks,172,83,83,0,89,113
+Primary pooled,jump_minus10,present,trusted_replay,172,114,0,114,58,153
+Primary pooled,jump_minus10,present,two_clocks,172,0,0,0,172,153
+Primary pooled,jump_plus10,present,trusted_replay,172,114,0,114,58,153
+Primary pooled,jump_plus10,present,two_clocks,172,0,0,0,172,153
+Primary pooled,nominal,drop_minute,trusted_replay,172,0,0,0,172,153
+Primary pooled,nominal,drop_minute,two_clocks,172,0,0,0,172,153
+Primary pooled,nominal,drop_day,trusted_replay,172,0,0,0,172,0
+Primary pooled,nominal,drop_day,two_clocks,172,0,0,0,172,0
+Primary pooled,nominal,wrong_slot,trusted_replay,172,3,0,3,169,153
+Primary pooled,nominal,wrong_slot,two_clocks,172,0,0,0,172,153
+Primary pooled,nominal,reverse,trusted_replay,172,1,0,1,171,153
+Primary pooled,nominal,reverse,two_clocks,172,1,0,1,171,153

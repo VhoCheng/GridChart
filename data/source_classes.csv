@@ -1,0 +1,9 @@
+cohort,size,groups,queries,ordered_swaps
+all,1,52,52,0
+all,2,31,62,62
+all,3,55,165,330
+all,4,21,84,252
+admitted_ambiguous,1,0,0,0
+admitted_ambiguous,2,13,26,26
+admitted_ambiguous,3,24,72,144
+admitted_ambiguous,4,9,36,108

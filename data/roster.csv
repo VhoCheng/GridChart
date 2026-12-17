@@ -1,0 +1,10 @@
+style,test,n,wrong_voltage,ungated,roster_check,agreed,wrong_agreed
+original,none,65,0,0,0,36,0
+original,missing_V,65,21,21,0,0,0
+original,missing_other,57,0,0,0,38,0
+jpeg90,none,65,0,0,0,34,0
+jpeg90,missing_V,65,21,21,0,0,0
+jpeg90,missing_other,57,0,0,0,37,0
+small,none,65,0,0,0,36,0
+small,missing_V,65,25,25,0,0,0
+small,missing_other,57,0,0,0,40,0
